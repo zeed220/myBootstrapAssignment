@@ -98,7 +98,45 @@ we run this command (git  remote add origin and page the http link copied from t
 
 to make your branch as a default branch you run this command (git push -u origin mybranch)
 
+this to push your work directly to GitHub 
 
+
+
+to make push to your other branch just simply type this command (git  push origin store)
+
+
+
+to merge your changes we run the command called git merge 
+
+there are two way either from local merchine or through GitHub server (
+
+
+
+merging from local machine command( git merge store)
+
+
+
+GIT CLONE VS  FORK
+
+&#x20;git cloning is when you are making a local copy of a GitHub repo 
+
+
+
+Fork: is when you are making remove copy of the GitHub repo 
+
+
+
+the command to clone a git repo : is 
+
+(git clone  url , follow by the repo url )
+
+
+
+forking it is wen you go to the git up account ad clone it up there 
+
+
+
+to clone someone else project you use this command ( git clone follow by the person url link)
 
 
 
