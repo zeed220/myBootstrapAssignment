@@ -1,5 +1,3 @@
-
-
 GIT / HGITHUB
 
 Git > this  is a version control tool.
@@ -20,7 +18,7 @@ if there is no git installed in your pc , go to https://git-scm.com
 
 
 
-then you close your cnd . and open your versual studio since that where your coding from. to check if it properly installed in your studio , type the command again (git -- version) 
+then you close your cnd . and open your versual studio since that where your coding from. to check if it properly installed in your studio , type the command again (git -- version)
 
 
 
@@ -36,13 +34,13 @@ GIT RESPNSITORY
 
 
 
-is like a folder that contain your project files 
+is like a folder that contain your project files
 
 
 
 git responsitory is a folder where git have access to.
 
-for us to initiallize responsitory  to a folder  we run the command (git init) 
+for us to initiallize responsitory  to a folder  we run the command (git init)
 
 
 
@@ -50,13 +48,13 @@ for us to initiallize responsitory  to a folder  we run the command (git init)
 
 STAGE ENVIRONMENT :
 
-a stage environement is basically an environement  that git provided for you to move ur untracked file to tracked state 
+a stage environement is basically an environement  that git provided for you to move ur untracked file to tracked state
 
 
 
 HOW CAN WE PERMITE GIT TO TRACK OUR CHANGES:
 
-we can track mutiple file at once or mutiple file . 
+we can track mutiple file at once or mutiple file .
 
 
 
@@ -69,6 +67,22 @@ all we need to do by typing the command (fit add filename)
 staging multiple file :
 
 using this command (git add . or git add --all)
+
+
+
+how to commits changes you have to  run this command >>>>> (git commit -m "message")
+
+
+
+what is branch
+
+
+
+git branch commands
+
+we use this command to create a branch (git branch -m branch-name 
+
+
 
 
 

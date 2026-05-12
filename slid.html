@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Grid Slideshow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Small cards for the grid */
+    .grid-img1 {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 6px;
+      
+    }
+
+    .carousel-control-prev{
+        display: none;
+    }
+  
+
+    @media (max-width: 767px) {
+      .grid-img { height: 120px; }
+    }
+
+  </style>
+</head>
+<body>
+
+<div id="gridCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500" aria-label="Grid slideshow">
+  <div class="carousel-inner">
+
+    <!-- Slide 1: 4 images in a grid -->
+    <div class="carousel-item active ">
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-3 g-2">
+        <div class="col">
+          <img src="img1.jpg " class="grid-img1 m-2" alt="Image 1 ">
+        </div>
+        <div class="col">
+          <img src="img2.jpg" class="grid-img1" alt="Image 2">
+        </div>
+        <div class="col">
+          <img src="img3.jpg" class="grid-img1" alt="Image 3">
+        </div>
+        <!-- <div class="col">
+          <img src="img4.jpg" class="grid-img1" alt="Image 4">
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Slide 2: next 4 images -->
+    <div class="carousel-item">
+      <div class="row row-cols-2 row-cols-sm-4 row-cols-md-4 g-2 ">
+        <div class="col">
+          <img src="img5.jpg"  class="grid-img1" alt="Image 5">
+        </div>
+        <div class="col">
+          <img src="img6.jpg" class="grid-img1" alt="Image 6">
+        </div>
+        <div class="col">
+          <img src="img7.jpg" class="grid-img1" alt="Image 7">
+        </div>
+        <div class="col">
+          <img src="img8.jpg" class="grid-img1" alt="Image 8">
+        </div>
+        <!-- <div class="col">
+          <img src="img9.jpg" class="grid-img1" alt="Image 9">
+        </div> -->
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- Optional controls (visible if you want manual navigation) -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#gridCarousel" data-bs-slide="prev" aria-label="Previous">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#gridCarousel" data-bs-slide="next" aria-label="Next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+</div>
+
+<br>
+<br>
+
+
+<div id="gridCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500" aria-label="Grid slideshow">
+  <div class="carousel-inner">
+
+    <!-- Slide 1: 4 images in a grid -->
+    <div class="carousel-item active">
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-3 g-2  ">
+        <div class="col">
+          <img src="sec1.jpg" class="grid-img1  d-block w-1" alt="Image 1 " width="100%">
+        </div>
+        <div class="col">
+          <img src="sec2.jpg" class="grid-img1" alt="Image 2" width="100%">
+        </div>
+        <div class="col">
+          <img src="sec3.jpg" class="grid-img1" alt="Image 3 " width="100%">
+        </div>
+        <!-- <div class="col">
+          <img src="img4.jpg" class="grid-img1" alt="Image 4">
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Slide 2: next 4 images -->
+    <div class="carousel-item">
+      <div class="row row-cols-2 row-cols-sm-4 row-cols-md-4 g-2 ">
+        <div class="col">
+          <img src="sec4.jpg"  class="grid-img1" alt="Image 5 " width="100%">
+        </div>
+        <div class="col">
+          <img src="sec5.jpg" class="grid-img1" alt="Image 6 " width="100%">
+        </div>
+        <div class="col">
+          <img src="sec6.jpg" class="grid-img1" alt="Image 7 " width="100%">
+        </div>
+        <div class="col">
+          <img src="sec7.jpg" class="grid-img1" alt="Image 8 " width="100%">
+        </div>
+        <!-- <div class="col">
+          <img src="img9.jpg" class="grid-img1" alt="Image 9">
+        </div> -->
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- Optional controls (visible if you want manual navigation) -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#gridCarousel" data-bs-slide="prev" aria-label="Previous">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#gridCarousel" data-bs-slide="next" aria-label="Next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+</div>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
