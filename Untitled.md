@@ -84,5 +84,21 @@ we use this command to create a branch (git branch -m branch-name
 
 
 
+to check the number of branch 
+
+we run this command (git branch)
+
+
+
+adding  GitHub repo to our local repo:
+
+we run this command (git  remote add origin and page the http link copied from the GitHub site )
+
+
+
+to make your branch as a default branch you run this command (git push -u origin mybranch)
+
+
+
 
 
